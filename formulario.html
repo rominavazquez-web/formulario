@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>romina</title>
+</head>
+<body>
+ <h1> Formulario de contacto </h1>
+ <form action="#" method="post"></form>
+ <fieldset>
+    <legend> Datos personales:</legend>
+    <label for="nombre">Nombre:</label>
+    <input id="nombre" name="nombre" type="text" required>
+    <br><br>
+    
+    <label for="correo"> Correo:</label>
+    <input type="email" id="correo" name="correo" required>
+    <br><br>
+
+
+
+    <label for="edad"> Edad:</label>
+    <input type="number" name="edad" id="edad" min="18" max="60" required>
+ </fieldset>
+
+    <fieldset>
+        <legend> Género</legend>
+        <input type="radio"id="f" name="genero" value="femenino">
+        <label for="f"> femenino </label>
+        <input type="radio" id="m" name="genero" value="masculino">
+      <label for="m"> Masculino</label>
+      <input type="radio" id="otro" name="genero" value="otro">
+      <label for="otro"> Otros</label>
+    </fieldset>
+    <fieldset>
+        <legend> Tu opinion es importante para nosotros </legend>
+        <label for="conmentarios">Comentarios</label> <br>
+        <textarea name="conmentarios" id="comentaerios" cols="30" rows="6"></textarea>
+    </fieldset>
+    <br>
+    <button type="submit"> Enviar </button>
+    <button type="reset"> Borrar </button>
+   
+</body>
+</html>
